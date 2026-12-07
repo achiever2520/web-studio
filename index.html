@@ -1546,8 +1546,8 @@ body.a .navcta:hover{background:var(--fg);color:var(--bg)}
 .a-gallery img{width:100%;height:100%;object-fit:cover;filter:saturate(.9) contrast(1.03);transition:opacity .5s}
 .a-gallery figure:nth-child(1) img{object-position:6% 10%;transform:scale(1.5)}
 .a-gallery figure:nth-child(2) img{object-position:50% 40%;transform:scale(1)}
-.a-gallery figure:nth-child(3) img{object-position:94% 56%;transform:scale(2.4);filter:grayscale(.6) contrast(1.06)}
-.a-gallery figure:nth-child(4) img{object-position:38% 94%;transform:scale(1.35)}
+.a-gallery figure:nth-child(3) img{object-position:28% 34%;transform:scale(2.05);filter:grayscale(.62) contrast(1.04)}
+.a-gallery figure:nth-child(4) img{object-position:84% 80%;transform:scale(1.18)}
 .a-gallery figure:hover img{opacity:.88}
 .a-gallery figcaption{position:absolute;inset:auto 0 0;padding:11px 12px;font-family:var(--mono);font-size:8.5px;letter-spacing:.2em;text-transform:uppercase;color:#fff;background:linear-gradient(0deg,rgba(0,0,0,.6),transparent)}
 
@@ -2252,7 +2252,7 @@ ${siteJS()}
    ============================================================ */
 function renderA(cfg, t, ctx) {
   const { img, stats, services, reviews, process, points } = ctx;
-  const caps = ['SIGNATURE', 'DETAIL', 'SPACE', 'PROCESS'];
+  const caps = ['SIGNATURE', 'DETAIL', 'TEXTURE', 'ATELIER'];
   const gallery = caps.map((c, i) => `
     <figure><img src="${img}" alt="${esc(cfg.brandKo)} ${esc(c)}"><figcaption>${esc(services[i] ? services[i].name : c)}</figcaption></figure>`).join('');
   const indexItems = stats.map(s => `<li data-stat>${statInner(s)}<span>${esc(s.label)}</span></li>`).join('');
