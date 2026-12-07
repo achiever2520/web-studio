@@ -10,8 +10,10 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B0B0C'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='15' font-weight='700' fill='%23fff' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Hahmlet:wght@400;500;600&family=Space+Grotesk:wght@400;600&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+KR:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Gowun+Batang:wght@400;700&family=Cinzel:wght@400;500&family=Bodoni+Moda:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
+<!-- 쇼룸 카드 미리보기용 서체 5종: 렌더를 막지 않도록 비동기 로드 -->
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500&family=Space+Grotesk:wght@600&family=JetBrains+Mono:wght@400&family=Noto+Serif+KR:wght@500&family=Gowun+Batang:wght@400&family=Cinzel:wght@400&display=swap">
 <script>if(new URLSearchParams(location.search).get('mode')==='builder'){document.documentElement.classList.add('builder')}</script>
 <style>
 /* ============================================================
@@ -927,7 +929,7 @@ const FACES = {
     latin: "'Cormorant Garamond','Hahmlet',serif",
     body: "'Pretendard',-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif",
     mono: "'IBM Plex Mono',ui-monospace,monospace",
-    google: 'Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Hahmlet:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500',
+    google: 'Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Hahmlet:wght@400;500&family=IBM+Plex+Mono:wght@400;500',
     h1: 'clamp(33px,6vw,86px)', lh1: 1.03, tr1: '-.035em', w1: 500,
     h2: 'clamp(27px,3.7vw,50px)', lh2: 1.2, tr2: '-.03em', w2: 500,
     kick: '.26em'
@@ -939,7 +941,7 @@ const FACES = {
     latin: "'Space Grotesk','Pretendard',sans-serif",
     body: "'Pretendard',-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif",
     mono: "'JetBrains Mono','IBM Plex Mono',ui-monospace,monospace",
-    google: 'Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600',
+    google: 'Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500',
     h1: 'clamp(32px,4.6vw,58px)', lh1: 1.05, tr1: '-.048em', w1: 600,
     h2: 'clamp(25px,3.1vw,39px)', lh2: 1.14, tr2: '-.04em', w2: 600,
     kick: '.2em'
@@ -951,7 +953,7 @@ const FACES = {
     latin: "'Plus Jakarta Sans','Pretendard',sans-serif",
     body: "'Plus Jakarta Sans','Pretendard',-apple-system,sans-serif",
     mono: "'IBM Plex Mono',ui-monospace,monospace",
-    google: 'Noto+Serif+KR:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500',
+    google: 'Noto+Serif+KR:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500',
     h1: 'clamp(27px,3.6vw,44px)', lh1: 1.26, tr1: '-.028em', w1: 500,
     h2: 'clamp(23px,2.8vw,34px)', lh2: 1.34, tr2: '-.022em', w2: 500,
     kick: '.22em'
@@ -963,7 +965,7 @@ const FACES = {
     latin: "'Playfair Display','Gowun Batang',serif",
     body: "'Pretendard',-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif",
     mono: "'IBM Plex Mono',ui-monospace,monospace",
-    google: 'Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Gowun+Batang:wght@400;700&family=IBM+Plex+Mono:wght@400;500',
+    google: 'Playfair+Display:ital,wght@0,400;0,500;1,400&family=Gowun+Batang:wght@400;700&family=IBM+Plex+Mono:wght@400;500',
     h1: 'clamp(30px,4.9vw,58px)', lh1: 1.3, tr1: '-.012em', w1: 400,
     h2: 'clamp(24px,3.2vw,40px)', lh2: 1.38, tr2: '-.01em', w2: 400,
     kick: '.28em'
@@ -975,7 +977,7 @@ const FACES = {
     latin: "'Cinzel','Noto Serif KR',serif",
     body: "'Pretendard',-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif",
     mono: "'IBM Plex Mono',ui-monospace,monospace",
-    google: 'Cinzel:wght@400;500;600&family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+KR:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500',
+    google: 'Cinzel:wght@400;500&family=Bodoni+Moda:wght@400;500&family=Noto+Serif+KR:wght@400;500&family=IBM+Plex+Mono:wght@400;500',
     h1: 'clamp(30px,4.6vw,56px)', lh1: 1.24, tr1: '-.02em', w1: 400,
     h2: 'clamp(24px,3vw,38px)', lh2: 1.28, tr2: '-.016em', w2: 400,
     kick: '.3em'
@@ -1979,6 +1981,7 @@ body.c .c-topbar .r{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;
 body.c .nav{position:static;background:var(--bg);border-bottom:1px solid var(--line);padding:13px 0}
 body.c .nav.scrolled{border-bottom-color:var(--line)}
 body.c .brand{font-size:18px;letter-spacing:.01em;font-weight:600}
+body.c h3{font-weight:500}
 body.c .navcta{border-radius:6px;background:var(--accent);color:var(--btn-ink);font-size:12px;padding:10px 16px}
 body.c .menu{font-size:13px}
 
@@ -2113,7 +2116,7 @@ body.d .menu.open a{color:var(--fg)}
 .d-hero .lead{color:rgba(255,255,255,.8);text-align:center;max-width:44ch;text-shadow:0 1px 24px rgba(0,0,0,.4)}
 .d-hero .btn{background:#fff;color:#17120E;border-radius:999px;padding:15px 30px}
 .d-hero .btn.ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5);color:#fff;backdrop-filter:blur(8px)}
-.d-scroll{position:absolute;left:0;right:0;bottom:24px;z-index:2;text-align:center;font-family:var(--mono);font-size:9px;letter-spacing:.32em;color:rgba(255,255,255,.6)}
+.d-scroll{position:absolute;left:0;right:0;bottom:24px;z-index:2;text-align:center;font-family:'Playfair Display',serif;font-style:italic;font-size:13px;letter-spacing:.3em;color:rgba(255,255,255,.72)}
 
 .d-marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;overflow:hidden;background:var(--bg)}
 .d-marquee div{display:flex;gap:40px;white-space:nowrap;animation:mq 36s linear infinite;font-family:var(--display);font-size:13.5px;color:var(--muted)}
@@ -2141,7 +2144,7 @@ body.d .menu.open a{color:var(--fg)}
 .d-menu-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,5vw,60px);align-items:center}
 .d-menu-img{margin:0;position:relative;overflow:hidden;aspect-ratio:4/5;max-height:620px;background:var(--surface)}
 .d-menu-img img{width:100%;height:100%;object-fit:cover}
-.d-menu-img figcaption{position:absolute;inset:auto 0 0;padding:13px 15px;font-family:var(--mono);font-size:8.5px;letter-spacing:.22em;text-transform:uppercase;color:#fff;background:linear-gradient(0deg,rgba(0,0,0,.55),transparent)}
+.d-menu-img figcaption{position:absolute;inset:auto 0 0;padding:13px 15px;font-family:'Playfair Display',serif;font-style:italic;font-size:12.5px;letter-spacing:.06em;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.5)}
 .d-board .kick{margin-bottom:14px}
 .d-board h2{max-width:18ch;margin-bottom:22px}
 .d-menu-list{list-style:none;margin:0;padding:0;display:grid;gap:0}
